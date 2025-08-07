@@ -111,6 +111,19 @@ RAG기반 투자정보 챗봇 서비스 제공
 프리미엄 정보 구독 서비스로 수익화 가능
 ```
 ---
+<img width="1300" height="1256" alt="시스템아키텍처" src="https://github.com/user-attachments/assets/3f209f2f-d0ac-4b8a-804e-8f3914745e77" />
+<img width="1906" height="1080" alt="메인사진3" src="https://github.com/user-attachments/assets/6f8345f1-919b-49a7-8d42-23ac1bb26c59" />
+<img width="1902" height="1080" alt="메인사진2" src="https://github.com/user-attachments/assets/e6f8ada2-f324-4125-8d74-552a89ed3b3b" />
+<img width="1906" height="1080" alt="메인사진1" src="https://github.com/user-attachments/assets/899a3123-4cce-4150-a7d7-ec28a9d4b7e9" />
+<img width="1920" height="1080" alt="서브사진7" src="https://github.com/user-attachments/assets/a72bf11a-3468-4224-963a-f03c7d318af8" />
+<img width="1904" height="1080" alt="서브사진6" src="https://github.com/user-attachments/assets/23f2d89c-3776-476d-9d62-920dfb52d734" />
+<img width="1904" height="1080" alt="서브사진5" src="https://github.com/user-attachments/assets/7645a6e2-2249-4d31-bf64-a01732b6c5cd" />
+<img width="1902" height="1080" alt="서브사진4" src="https://github.com/user-attachments/assets/2bbcb2b6-3e28-476a-80a4-3fdb12dcc195" />
+<img width="1904" height="2021" alt="서브사진3" src="https://github.com/user-attachments/assets/4e5d294b-e740-4109-b76b-039e499e44c0" />
+<img width="1900" height="1080" alt="서브사진2" src="https://github.com/user-attachments/assets/acc0716b-97a2-4b47-9ce2-d4c9517cb0cc" />
+<img width="654" height="914" alt="서브사진1" src="https://github.com/user-attachments/assets/7d953a88-e7f6-4116-9cb9-2ffeb97aec37" />
+
+---
 ```
 라이선스
 본 프로젝트는 MIT License를 따릅니다.
